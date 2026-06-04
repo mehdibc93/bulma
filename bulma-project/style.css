@@ -1,0 +1,16 @@
+body {
+  min-height: 100vh;
+}
+
+.card {
+  height: 100%;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.footer {
+  margin-top: 50px;
+}
